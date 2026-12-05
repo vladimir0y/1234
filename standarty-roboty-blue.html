@@ -1,0 +1,367 @@
+<title>Стандарти роботи · синій</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap&subset=cyrillic">
+<style>
+/* Layout: cream poster longread — a master seen from behind, his body opening into a blue valley with a lake and a cliff tower, a city skyline spilling below; cream chapters alternate with deep blue. Single deliberate look. */
+:root{
+  --cream:#F1EDE3;--cream2:#E7E1D3;--paper:#F8F5EE;
+  --b1:#DDEBFA;--b2:#8EC3F2;--b3:#3F86E0;--b4:#1D52B8;--b5:#12307A;--navy:#0A1A45;--navy2:#132A62;
+  --warm:#E08A3C;--txt:#141C33;--soft:#5E6476;--on:#E8EFFA;
+  --d:"Unbounded",system-ui,sans-serif;--s:"JetBrains Mono",ui-monospace,monospace;--b:"IBM Plex Sans",system-ui,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--txt);font-family:var(--b);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:var(--d);font-weight:800;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+button,input{font:inherit;color:inherit}
+.w{max-width:1160px;margin:0 auto;padding-left:max(clamp(16px,4vw,40px),env(safe-area-inset-left,0px));padding-right:max(clamp(16px,4vw,40px),env(safe-area-inset-right,0px));position:relative;z-index:2}
+.kick{font-family:var(--s);font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--b4)}
+.h2{font-size:clamp(26px,4vw,54px);line-height:1.08;text-transform:uppercase;color:var(--navy);margin-top:18px;max-width:18ch}
+.lead{margin-top:24px;font-size:clamp(18px,1.5vw,21px);line-height:1.6;max-width:38rem}
+.sec{position:relative;padding-block:clamp(56px,7vw,104px) clamp(64px,8vw,120px)}
+.bgc{background:var(--cream)}.bgw{background:var(--paper)}.bgn{background:var(--navy);color:var(--on)}
+.bgn .kick{color:var(--b2)}.bgn .h2{color:var(--on)}.bgn .lead{color:rgba(232,239,250,.84)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--b3);outline-offset:3px}
+/* hero */
+.hero{background:var(--cream)}
+.poster{max-width:760px;margin:0 auto;padding:clamp(16px,3vw,40px) max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.poster svg{display:block;width:100%;height:auto}
+.tblock{background:var(--navy);text-align:center;padding:clamp(36px,5vw,64px) max(16px,env(safe-area-inset-right,0px)) clamp(36px,4vw,56px) max(16px,env(safe-area-inset-left,0px));color:var(--on)}
+.tblock .pre{font-family:var(--s);font-weight:700;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--b2)}
+.tblock .pre small{display:block;font-size:.7em;margin-top:4px}
+.tblock h1{font-size:clamp(30px,6vw,84px);line-height:1.04;text-transform:uppercase;margin-top:18px}
+.tblock .sub{font-family:var(--s);font-weight:700;font-size:clamp(12px,1.3vw,16px);letter-spacing:.32em;text-transform:uppercase;color:var(--b3);margin-top:14px}
+.credits{max-width:860px;margin:36px auto 0;font-family:var(--s);font-weight:700;text-transform:uppercase;font-size:13px;line-height:1.9;color:var(--b2);letter-spacing:.06em}
+.credits small{font-size:.78em;font-weight:400;margin-right:.35em;color:var(--b3)}
+.credits span{margin-right:.7em}
+/* brush dividers */
+.br{position:relative;height:clamp(54px,7vw,96px);margin:-1px 0;overflow:hidden}
+.br svg{position:absolute;inset:0;width:100%;height:100%}
+/* I compare */
+.cmp{margin-top:56px;display:flex;flex-direction:column}
+.cmp .hd,.cmp .row{display:grid;grid-template-columns:minmax(0,1fr) 48px minmax(0,1fr);gap:16px;align-items:baseline}
+.cmp .hd{font-family:var(--s);font-weight:700;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--b4);padding-bottom:14px;border-bottom:2px solid var(--navy)}
+.cmp .row{padding:22px 0;border-bottom:1px solid rgba(10,26,69,.16)}
+.cmp .ev{font-size:18px;color:var(--soft)}
+.cmp .ar{font-family:var(--d);font-size:24px;color:var(--b3);line-height:1}
+.cmp .ind{font-family:var(--d);font-size:clamp(16px,1.5vw,20px);line-height:1.3;text-transform:uppercase;color:var(--b5)}
+/* II anatomy */
+.lvls{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.lvls button{font-family:var(--d);font-weight:800;font-size:13px;letter-spacing:.04em;text-transform:uppercase;padding:13px 22px;border-radius:999px;border:2px solid var(--b2);background:transparent;cursor:pointer;color:var(--on);transition:background .2s,color .2s}
+.lvls button[aria-pressed="true"]{background:var(--b2);color:var(--navy)}
+.lvls button:hover{background:rgba(142,195,242,.14)}
+.lvls button[aria-pressed="true"]:hover{background:var(--b2)}
+.note{margin-top:18px;font-size:16px;color:var(--b1);min-height:1.6em}
+.parts{margin-top:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.part{display:flex;flex-direction:column;background:var(--navy2);border-radius:10px;overflow:hidden}
+.part .pic{aspect-ratio:16/9;max-width:100%;background:var(--b1)}
+.part .pic svg{display:block;width:100%;height:100%}
+.part .body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+.part .n{font-family:var(--s);font-weight:700;font-size:12px;letter-spacing:.2em;color:var(--b2)}
+.part h3{font-size:18px;text-transform:uppercase;color:var(--on)}
+.part p{font-size:16px;line-height:1.5;color:rgba(232,239,250,.86);transition:opacity .25s}
+.part p.fade{opacity:0}
+/* III depths */
+.depth{margin-top:48px;display:flex;flex-direction:column;border-radius:10px;overflow:hidden}
+.lv{display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1.1fr) auto;gap:20px;align-items:center;padding:22px clamp(16px,2.4vw,28px);cursor:pointer;border:0;text-align:left;width:100%}
+.lv:nth-child(1){background:var(--b1);color:var(--navy)}
+.lv:nth-child(2){background:var(--b2);color:var(--navy)}
+.lv:nth-child(3){background:var(--b4);color:var(--on)}
+.lv:nth-child(4){background:var(--b5);color:var(--on)}
+.lv .lamps{display:flex;gap:6px}
+.lv .lamps i{width:12px;height:12px;border-radius:50%;border:2px solid currentColor;opacity:.5}
+.lv .lamps i.on{background:currentColor;opacity:1}
+.lv h3{font-size:18px;text-transform:uppercase}
+.lv .d{font-size:16px;line-height:1.45}
+.lv .here{font-family:var(--s);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:8px 14px;border:2px solid currentColor;border-radius:999px;white-space:nowrap;opacity:.6}
+.lv[aria-pressed="true"]{box-shadow:inset 6px 0 0 var(--warm)}
+.lv[aria-pressed="true"] .here{background:var(--warm);color:var(--navy);border-color:var(--warm);opacity:1}
+.advice{margin-top:18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;background:var(--paper);border-radius:10px;padding:20px 22px}
+.advice i{width:40px;height:40px;border-radius:50%;background:var(--warm);box-shadow:0 0 0 8px rgba(224,138,60,.2)}
+.advice p{font-size:17px}.advice b{font-weight:600}
+/* IV cycle */
+.cyc{margin-top:48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.cyc svg{display:block;width:100%;height:auto;max-width:460px;margin-inline:auto}
+.cyc ol{margin:0;padding:0;display:flex;flex-direction:column;gap:18px}
+.cyc li{list-style:none;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:baseline}
+.cyc li b{font-family:var(--d);font-weight:800;font-size:28px;color:var(--b2);line-height:1}
+.cyc li h3{font-size:17px;text-transform:uppercase;color:var(--on)}
+.cyc li p{font-size:16px;color:rgba(232,239,250,.8);margin-top:2px}
+.cyc-note{margin-top:28px;font-family:var(--s);font-weight:700;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--warm)}
+/* V */
+.ls{margin-top:56px;display:flex;flex-direction:column;gap:12px}
+.ls .hd,.ls .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.ls .hd span{font-family:var(--s);font-weight:700;font-size:13px;letter-spacing:.22em;text-transform:uppercase}
+.ls .hd span:first-child{color:var(--b4)}.ls .hd span:last-child{color:var(--navy)}
+.ls .row>div{padding:22px 24px;font-size:18px;line-height:1.5;border-radius:6px}
+.ls .lt{background:var(--b1)}
+.ls .sh{background:var(--navy);color:var(--on)}
+/* VI checklist */
+.chk{margin-top:48px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.items{display:flex;flex-direction:column;gap:8px}
+.items label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;align-items:start;padding:14px 16px;background:var(--paper);border-radius:8px;cursor:pointer;font-size:17px;line-height:1.45}
+.items input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--b4)}
+.items label:has(input:checked){background:var(--b1)}
+.meter{background:var(--navy);color:var(--on);border-radius:10px;overflow:hidden;position:sticky;top:calc(env(safe-area-inset-top,0px) + 20px)}
+.meter .mp svg{display:block;width:100%;height:auto}
+.meter .mb{padding:8px 24px 26px}
+.meter .lvl{font-family:var(--d);font-weight:800;font-size:24px;text-transform:uppercase;color:var(--b2)}
+.meter .cnt{font-family:var(--s);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--b3);margin-top:4px;font-variant-numeric:tabular-nums}
+.meter p.t{margin-top:14px;font-size:16px;line-height:1.5;color:rgba(232,239,250,.86)}
+/* VII */
+.route{margin-top:56px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;counter-reset:r}
+.route li{list-style:none;counter-increment:r;display:flex;flex-direction:column;gap:10px;padding-top:18px;border-top:2px solid var(--b3)}
+.route li::before{content:"0" counter(r);font-family:var(--d);font-weight:800;font-size:40px;line-height:1;color:var(--b2)}
+.route h3{font-size:17px;line-height:1.2;text-transform:uppercase;color:var(--on)}
+.route p{font-size:16px;color:rgba(232,239,250,.8)}
+.endc{margin-top:72px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.endc .fig{width:min(260px,60vw)}.endc .fig svg{display:block;width:100%;height:auto}
+.endc .t{font-family:var(--d);font-size:clamp(24px,3.6vw,48px);line-height:1.1;text-transform:uppercase;margin-top:14px}
+.endc .s{font-family:var(--s);font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--b3);font-size:13px;margin-top:14px}
+@media(prefers-reduced-motion:reduce){.part p,.lvls button{transition:none}html{scroll-behavior:auto}}
+@media(max-width:980px){.parts{grid-template-columns:repeat(2,minmax(0,1fr))}.route{grid-template-columns:repeat(2,minmax(0,1fr))}.cyc,.chk{grid-template-columns:1fr}.meter{position:static}.lv{grid-template-columns:100px minmax(0,1fr) auto}.lv .d2{grid-column:2/4}}
+@media(max-width:760px){.cmp .hd{display:none}.cmp .row{grid-template-columns:1fr;gap:6px}.cmp .ar{display:none}.ls .row{grid-template-columns:1fr;gap:6px;margin-bottom:10px}.ls .hd{display:none}.parts{grid-template-columns:1fr}}
+@media(max-width:520px){.route{grid-template-columns:1fr}.lv{grid-template-columns:1fr;gap:8px}.lv .d2{grid-column:auto}.lvls button{padding:11px 16px;font-size:12px}}
+</style>
+
+<header class="hero">
+<div class="poster" id="heroArt" aria-hidden="true"></div>
+<div class="tblock">
+<p class="pre">Курс для керівників і команд<small>представляє</small></p>
+<h1>Стандарти роботи</h1>
+<p class="sub">Порядок, що веде крізь долину</p>
+<p class="credits"><span><small>Формат</small>курс · 7 модулів</span><span><small>Тривалість</small>40 хвилин</span><span><small>Методи</small>SOP, Definition of Done, цикл SDCA</span><span><small>Для</small>керівників, власників процесів, команд</span></p>
+</div>
+</header>
+
+<div class="br" data-a="#0A1A45" data-b="#F8F5EE"></div>
+
+<section class="sec bgw">
+<div class="w">
+<p class="kick">I · Навіщо стандарт</p>
+<h2 class="h2">Найкращий відомий спосіб робити роботу сьогодні</h2>
+<p class="lead">Стандарт не обмежує людей. Він звільняє голову від рутини і дає точку, від якої можна покращувати. Без нього кожне покращення живе лише в одній голові.</p>
+<div class="cmp">
+<div class="hd"><span>Без стандарту</span><span></span><span>Зі стандартом</span></div>
+<div class="row"><p class="ev">Кожен робить по-своєму, результат залежить від того, хто виконував.</p><span class="ar">→</span><p class="ind">Результат передбачуваний, хто б не виконував</p></div>
+<div class="row"><p class="ev">Новачок місяць вчиться, розпитуючи всіх підряд.</p><span class="ar">→</span><p class="ind">Новачок працює за інструкцією з першого тижня</p></div>
+<div class="row"><p class="ev">Ті самі помилки повторюються щокварталу.</p><span class="ar">→</span><p class="ind">Кожна помилка змінює стандарт, щоб не повторитися</p></div>
+<div class="row"><p class="ev">Знахідки найкращого виконавця йдуть разом із ним.</p><span class="ar">→</span><p class="ind">Знахідка однієї людини стає нормою для всіх</p></div>
+</div>
+</div>
+</section>
+
+<div class="br" data-a="#F8F5EE" data-b="#0A1A45"></div>
+
+<section class="sec bgn">
+<div class="w">
+<p class="kick">II · Анатомія стандарту</p>
+<h2 class="h2">Шість частин, без яких стандарт не тримається</h2>
+<p class="lead">Оберіть приклад і подивіться, як кожна частина виглядає в реальному процесі.</p>
+<div class="lvls" id="lvls" role="group" aria-label="Приклад стандарту">
+<button type="button" data-l="0" aria-pressed="true">Обробка заявки</button>
+<button type="button" data-l="1" aria-pressed="false">Код-рев’ю</button>
+<button type="button" data-l="2" aria-pressed="false">Закриття місяця</button>
+</div>
+<p class="note" id="note" aria-live="polite"></p>
+<div class="parts" id="parts"></div>
+</div>
+</section>
+
+<div class="br" data-a="#0A1A45" data-b="#F1EDE3"></div>
+
+<section class="sec bgc">
+<div class="w">
+<p class="kick">III · Чотири висоти</p>
+<h2 class="h2">Наскільки живий ваш стандарт</h2>
+<p class="lead">Стандарт проходить чотири рівні: від туману, де кожен робить як знає, до вершини, де команда сама його покращує. Натисніть рівень, на якому ви зараз.</p>
+<div class="depth" id="depth" role="group" aria-label="Рівень зрілості стандарту"></div>
+<div class="advice" aria-live="polite"><i aria-hidden="true"></i><p id="advice"></p></div>
+</div>
+</section>
+
+<div class="br" data-a="#F1EDE3" data-b="#0A1A45"></div>
+
+<section class="sec bgn">
+<div class="w">
+<p class="kick">IV · Коло стежки</p>
+<h2 class="h2">Стандарт не застигає в камені</h2>
+<p class="lead">Цикл SDCA тримає роботу стабільною, а коли команда знаходить кращий спосіб, він перетворюється на новий стандарт.</p>
+<div class="cyc">
+<div id="cycle" aria-hidden="true"></div>
+<ol>
+<li><b>S</b><div><h3>Стандартизувати</h3><p>Записати найкращий відомий спосіб на одній сторінці з критеріями якості.</p></div></li>
+<li><b>D</b><div><h3>Виконати</h3><p>Працювати за стандартом усім, хто робить цю роботу, без винятків.</p></div></li>
+<li><b>C</b><div><h3>Перевірити</h3><p>Дивитися на метрику й на відхилення: де стандарт не спрацював і чому.</p></div></li>
+<li><b>A</b><div><h3>Діяти</h3><p>Виправити відхилення або оновити стандарт, якщо знайшли кращий спосіб.</p></div></li>
+</ol>
+</div>
+<p class="cyc-note">Оновлений стандарт старий стандарт замінює, а не доповнює</p>
+</div>
+</section>
+
+<div class="br" data-a="#0A1A45" data-b="#F8F5EE"></div>
+
+<section class="sec bgw">
+<div class="w">
+<p class="kick">V · Ясне небо і туман</p>
+<h2 class="h2">Добрий стандарт і мертвий документ</h2>
+<p class="lead">Більшість стандартів помирає не через поганий зміст, а через те, що їх неможливо використати в роботі.</p>
+<div class="ls">
+<div class="hd"><span>Ясно</span><span>Туман</span></div>
+<div class="row"><div class="lt">Займає одну сторінку і читається за три хвилини.</div><div class="sh">Сорок сторінок, які ніхто не відкривав після затвердження.</div></div>
+<div class="row"><div class="lt">Описує результат і критерії якості.</div><div class="sh">Перелічує кроки без пояснення, навіщо вони.</div></div>
+<div class="row"><div class="lt">Має власника і дату наступного перегляду.</div><div class="sh">Написаний колись, ким саме — невідомо.</div></div>
+<div class="row"><div class="lt">Показує приклад хорошого і поганого результату.</div><div class="sh">Обходиться загальними словами «якісно» і «вчасно».</div></div>
+<div class="row"><div class="lt">Змінюється, коли команда знаходить кращий спосіб.</div><div class="sh">Захищається від змін, бо «так заведено».</div></div>
+</div>
+</div>
+</section>
+
+<div class="br" data-a="#F8F5EE" data-b="#F1EDE3"></div>
+
+<section class="sec bgc">
+<div class="w">
+<p class="kick">VI · Спорядження</p>
+<h2 class="h2">Перевірте свій стандарт</h2>
+<p class="lead">Візьміть один стандарт вашої команди й позначте, що про нього правда. Кожна позначка додає висоти.</p>
+<div class="chk">
+<div class="items" id="items"></div>
+<aside class="meter" aria-live="polite"><div class="mp" id="meterPic" aria-hidden="true"></div><div class="mb"><p class="lvl" id="lvl"></p><p class="cnt" id="cnt"></p><p class="t" id="lt"></p></div></aside>
+</div>
+</div>
+</section>
+
+<div class="br" data-a="#F1EDE3" data-b="#0A1A45"></div>
+
+<section class="sec bgn">
+<div class="w">
+<p class="kick">VII · Перший перехід</p>
+<h2 class="h2">Чотири кроки на наступний місяць</h2>
+<p class="lead">Почніть з одного процесу. Один живий стандарт переконує команду краще, ніж десять затверджених.</p>
+<ol class="route">
+<li><h3>Оберіть процес</h3><p>Той, де помилки повторюються найчастіше або де новачки питають найбільше.</p></li>
+<li><h3>Запишіть найкращого</h3><p>Як цю роботу робить найсильніший виконавець. Одна сторінка, з прикладом результату.</p></li>
+<li><h3>Дайте новачку</h3><p>Хай виконає роботу лише за записом. Кожне його питання означає дірку в стандарті.</p></li>
+<li><h3>Призначте власника</h3><p>І дату перегляду через місяць. Без власника стандарт згасне за квартал.</p></li>
+</ol>
+<div class="endc"><div class="fig" id="endFig" aria-hidden="true"></div><p class="t">Порядок, що веде крізь долину</p><p class="s">Стандарти роботи · курс для команд</p></div>
+</div>
+</section>
+
+<script>
+const rnd=s=>()=>{s=(s*9301+49297)%233280;return s/233280};
+const f=n=>n.toFixed(1);
+let UID=0;
+function ridge(seed,{gy,n,hMin,hMax,W,H,jit=12}){const r=rnd(seed);let d=`M-20,${H} L-20,${f(gy)}`;
+for(let i=0;i<n;i++){const x=i*W/n+r()*W/n*.4,w=W/n*(.6+r()*.7),h=hMin+r()*(hMax-hMin),g=gy+(r()-.5)*jit;
+d+=` L${f(x)},${f(g)} L${f(x+w*.3)},${f(g-h*.55)} L${f(x+w*.42)},${f(g-h*.62)} L${f(x+w*.55)},${f(g-h)} L${f(x+w*.68)},${f(g-h*.7)} L${f(x+w*.8)},${f(g-h*.45)} L${f(x+w)},${f(g)}`}
+return d+` L${W+20},${f(gy)} L${W+20},${H} Z`}
+/* castle skyline along a baseline */
+function skyline(seed,x0,x1,gy,s,c){const r=rnd(seed);let o=`<g fill="${c}">`,x=x0;
+while(x<x1){const w=(14+r()*34)*s,h=(20+r()*90)*s;o+=`<rect x="${f(x)}" y="${f(gy-h)}" width="${f(w)}" height="${f(h+400)}"/>`;
+if(r()<.4){const n=Math.max(2,Math.round(w/(7*s)));for(let k=0;k<n;k++)o+=`<rect x="${f(x+k*w/n)}" y="${f(gy-h-6*s)}" width="${f(w/n*.55)}" height="${f(6*s)}"/>`}
+else if(r()<.4)o+=`<path d="M${f(x-3*s)},${f(gy-h)} L${f(x+w/2)},${f(gy-h-26*s)} L${f(x+w+3*s)},${f(gy-h)}Z"/>`;
+if(r()<.12)o+=`<rect x="${f(x+w/2-1*s)}" y="${f(gy-h-40*s)}" width="${f(2*s)}" height="${f(40*s)}"/><path d="M${f(x+w/2+1*s)},${f(gy-h-40*s)} l${f(18*s)},${f(5*s)} l${f(-18*s)},${f(5*s)}Z"/>`;
+x+=w+(r()*14)*s}return o+'</g>'}
+/* cliff with a watch tower */
+const cliffTower=(x,gy,s,c)=>`<g fill="${c}"><path d="M${f(x-110*s)},${f(gy)} L${f(x-70*s)},${f(gy-80*s)} L${f(x-50*s)},${f(gy-150*s)} L${f(x-20*s)},${f(gy-190*s)} L${f(x+40*s)},${f(gy-200*s)} L${f(x+70*s)},${f(gy-150*s)} L${f(x+90*s)},${f(gy-60*s)} L${f(x+130*s)},${f(gy)} Z"/>
+<rect x="${f(x-12*s)}" y="${f(gy-330*s)}" width="${f(44*s)}" height="${f(140*s)}"/><rect x="${f(x-18*s)}" y="${f(gy-340*s)}" width="${f(56*s)}" height="${f(14*s)}"/>${[0,1,2,3].map(k=>`<rect x="${f(x-18*s+k*15*s)}" y="${f(gy-352*s)}" width="${f(8*s)}" height="${f(12*s)}"/>`).join('')}<rect x="${f(x+6*s)}" y="${f(gy-392*s)}" width="${f(10*s)}" height="${f(44*s)}"/><rect x="${f(x+30*s)}" y="${f(gy-280*s)}" width="${f(26*s)}" height="${f(90*s)}"/></g>`;
+/* tiny traveller from behind with a measuring staff and warm scarf */
+const traveller=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><rect x="22" y="-118" width="5" height="122" fill="#0B1A40" transform="rotate(8 24 0)"/><circle cx="31" cy="-122" r="6" fill="none" stroke="#0B1A40" stroke-width="3"/><g fill="#0B1A40"><ellipse cx="0" cy="-86" rx="10" ry="12"/><path d="M-14,-72 Q0,-78 14,-72 L18,-34 L12,0 L4,0 L2,-28 L-2,-28 L-4,0 L-12,0 L-18,-34 Z"/><rect x="-12" y="-66" width="24" height="26" rx="5" fill="#13307A"/></g><path d="M-10,-74 Q0,-68 10,-74 L8,-66 Q0,-62 -8,-66Z" fill="#E08A3C"/><path d="M6,-70 L14,-48 L9,-47 L3,-66Z" fill="#E08A3C"/></g>`;
+const STOPS=[[0,'#EAF3FD'],[.3,'#AFD3F6'],[.5,'#5E9BE6'],[.64,'#2B66CF'],[.78,'#163E9A'],[.9,'#0D2463'],[1,'#081845']];
+function valley(id,W,H,s,opt={}){const top=opt.top??H*.4,gy=opt.gy??H*.62;
+let o=`<linearGradient id="${id}g" x1="0" y1="0" x2="0" y2="1">${STOPS.map(([a,c])=>`<stop offset="${a}" stop-color="${c}"/>`).join('')}</linearGradient><rect x="-20" y="-20" width="${W+40}" height="${H+40}" fill="url(#${id}g)"/>`;
+o+=`<circle cx="${f(W*.48)}" cy="${f(gy-110*s)}" r="${f(70*s)}" fill="#F3F8FE" opacity=".55"/><g fill="none" stroke="#F3F8FE" stroke-linecap="round" opacity=".5"><path d="M${f(W*.15)},${f(top-40*s)} q${f(W*.2)},-${f(12*s)} ${f(W*.4)},0" stroke-width="${f(6*s)}"/></g>`;
+o+=`<path d="${ridge(opt.seed||3,{gy:gy-40*s,n:4,hMin:120*s,hMax:240*s,W,H})}" fill="#86B8EE" opacity=".95"/>`;
+o+=`<path d="${ridge((opt.seed||3)+11,{gy:gy+10*s,n:5,hMin:60*s,hMax:150*s,W,H})}" fill="#4A84D8"/>`;
+o+=`<rect x="-20" y="${f(gy+10*s)}" width="${W+40}" height="${f(70*s)}" fill="#A9D0F5"/>`;for(let k=0;k<6;k++)o+=`<rect x="${f(W*(.2+k*.1))}" y="${f(gy+24*s+k*8*s)}" width="${f(W*.12)}" height="${f(2*s)}" fill="#E6F1FC" opacity=".7"/>`;
+o+=`<path d="M-20,${f(gy+40*s)} L${f(W*.08)},${f(gy+20*s)} L${f(W*.2)},${f(gy+36*s)} L${f(W*.3)},${f(gy+70*s)} L-20,${f(gy+90*s)}Z" fill="#2559BF"/>`;
+if(opt.tower!==false)o+=cliffTower(W*(opt.tx??.74),gy+60*s,s,'#1C4AA6');
+o+=`<path d="M-20,${f(gy+150*s)} L${f(W*.25)},${f(gy+110*s)} L${f(W*.52)},${f(gy+104*s)} L${f(W*.62)},${f(gy+130*s)} L${f(W+20)},${f(gy+160*s)} L${f(W+20)},${H+20} L-20,${H+20}Z" fill="#12307A"/>`;
+if(opt.trav!==false)o+=traveller(W*(opt.vx??.46),gy+108*s,1.15*s);
+o+=skyline((opt.seed||3)+5,-20,W+20,gy+250*s,s*1.1,'#081845');
+return o}
+const DEFS=`<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="brush" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".012 .06" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="16"/></filter><filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 .05 0 0 0 0 .1 0 0 0 0 .3 0 0 0 .35 0"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs></svg>`;
+document.body.insertAdjacentHTML('afterbegin',DEFS);
+function panel({W,H,shapes,s,opt={},outside='',after=''}){const id='v'+(UID++);
+return`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet"><defs><mask id="${id}m" maskUnits="userSpaceOnUse" x="-40" y="-40" width="${W+80}" height="${H+80}"><g fill="#fff" filter="url(#brush)">${shapes}</g></mask></defs>${outside}<g mask="url(#${id}m)">${valley(id,W,H,s,opt)}<rect width="${W}" height="${H}" fill="#000" filter="url(#grain)"/></g>${after}</svg>`}
+
+/* HERO: master seen from behind, a measuring staff across the back */
+(function(){const W=1000,H=1200;
+const body=`<ellipse cx="575" cy="250" rx="98" ry="114"/><path d="M482,226 Q500,134 590,132 Q676,140 676,236 L688,280 Q660,262 640,258 Q610,320 560,340 Z"/><path d="M520,330 L620,330 L640,410 L500,410 Z"/>
+<path d="M300,430 Q560,350 770,432 L812,580 L830,800 L788,1080 L700,1110 L360,1110 L282,1060 L262,800 L262,580 Z"/>
+<path d="M300,446 L226,580 L194,780 L196,980 L214,1040 L250,1050 L268,1020 L258,960 L270,800 L306,640 Z"/>
+<path d="M764,442 L838,580 L872,780 L866,980 L846,1040 L808,1048 L792,1016 L806,960 L798,800 L770,650 Z"/>`;
+let out='';const r=rnd(41);for(let k=0;k<7;k++){const y=620+r()*380,x=k%2?874+r()*20:188-r()*24,l=60+r()*120;out+=`<path d="M${f(x)},${f(y)} l${f((k%2?1:-1)*(6+r()*10))},${f(l)}" stroke="#12307A" stroke-width="${f(4+r()*10)}" stroke-linecap="round" opacity="${f(.5+r()*.4)}"/>`}
+const after=skyline(77,330,780,1150,1.4,'#081845');
+document.getElementById('heroArt').innerHTML=panel({W,H,shapes:body,s:1.25,opt:{seed:6,top:430,gy:640,tx:.6,vx:.36},outside:out,after})})();
+
+/* brush dividers */
+document.querySelectorAll('.br').forEach((el,i)=>{const A=el.dataset.a,B=el.dataset.b,r=rnd(13+i*31);el.style.background=B;let o='';
+let d='M0,0 L0,20';for(let x=0;x<=1440;x+=20)d+=` L${x},${f(16+r()*22+Math.sin(x/140+i)*10)}`;o+=`<path d="${d} L1440,0Z" fill="${A}"/>`;
+for(let k=0;k<14;k++){const x=r()*1440,w=60+r()*260,y=28+r()*50;o+=`<path d="M${f(x)},${f(y)} q${f(w/2)},${f(-4+r()*8)} ${f(w)},0" stroke="${A}" stroke-width="${f(2+r()*6)}" stroke-linecap="round" fill="none" opacity="${f(.4+r()*.5)}"/>`}
+el.innerHTML=`<svg viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">${o}</svg>`});
+
+/* II anatomy: six vignettes, each a different silhouette over the valley */
+const EX=[{n:'Служба підтримки: як обробити заявку клієнта.',p:['Клієнт отримує відповідь по суті протягом 4 робочих годин.','Керівник служби підтримки. Оновлює стандарт і стежить за метрикою.','Вхід: заявка в хелпдеску. Вихід: відповідь клієнту і закрита або передана заявка.','Класифікувати за темою, перевірити історію клієнта, відповісти за шаблоном або ескалювати.','Відповідь закриває питання без уточнень, тон за гайдом, заявка має тег теми.','Щокварталу або після трьох однакових скарг.']},
+{n:'Розробка: як переглядати зміни в коді.',p:['Кожна зміна переглянута іншою людиною до злиття в основну гілку.','Тімлід платформи.','Вхід: pull request з описом. Вихід: схвалення або список зауважень.','Прочитати опис, запустити тести, пройти чек-лист, залишити коментарі.','Тести зелені, немає коментарів без відповіді, документацію оновлено.','Раз на пів року на ретро команди.']},
+{n:'Фінанси: як закрити місяць.',p:['Звітність готова до 5-го робочого дня наступного місяця.','Головний бухгалтер.','Вхід: первинні документи за місяць. Вихід: підписана звітність.','Звірка банку, нарахування, перевірка балансу, підпис.','Розбіжність зі звіркою менше 0,1%, усі акти підписані.','Після кожного аудиту.']}];
+const PARTS=['Мета','Власник','Вхід і вихід','Кроки','Критерії якості','Перегляд'];
+const vs=[
+`<circle cx="320" cy="180" r="150"/><circle cx="320" cy="180" r="170" fill="none" stroke="#fff" stroke-width="10"/>`,
+`<ellipse cx="320" cy="96" rx="52" ry="60"/><path d="M220,350 L230,210 Q320,160 410,210 L420,350 Z"/>`,
+`<path d="M60,140 L400,140 L400,70 L560,180 L400,290 L400,220 L60,220 Z"/>`,
+`<path d="M80,350 L80,280 L190,280 L190,210 L300,210 L300,140 L410,140 L410,70 L560,70 L560,350 Z"/>`,
+`<path d="M210,30 L430,30 L430,330 L210,330 Z"/><path d="M450,120 L520,190 L610,60" stroke="#fff" stroke-width="34" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+`<circle cx="320" cy="180" r="150"/><path d="M320,30 L340,180 L320,200 L300,180 Z" fill="#000"/><path d="M320,180 L420,240" stroke="#000" stroke-width="16" stroke-linecap="round"/>`];
+const parts=document.getElementById('parts'),note=document.getElementById('note');
+parts.innerHTML=PARTS.map((n,i)=>`<article class="part"><div class="pic" aria-hidden="true">${panel({W:640,H:360,shapes:vs[i],s:.55,opt:{seed:20+i*7,top:130,gy:200,tower:i%2===0,trav:i===3||i===1,tx:.7,vx:.44}})}</div><div class="body"><span class="n">0${i+1}</span><h3>${n}</h3><p></p></div></article>`).join('');
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function fill(l){parts.querySelectorAll('.body p').forEach((p,i)=>p.textContent=EX[l].p[i]);note.textContent=EX[l].n}
+function setL(l){document.querySelectorAll('#lvls button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===l));const ps=parts.querySelectorAll('.body p');ps.forEach(p=>p.classList.add('fade'));setTimeout(()=>{fill(l);ps.forEach(p=>p.classList.remove('fade'))},rm?0:180)}
+document.getElementById('lvls').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setL(+b.dataset.l)});
+fill(0);
+
+/* III levels */
+const LV=[['Туман','Стандарту немає. Кожен робить, як знає, результат залежить від людини.','Опишіть, як цю роботу роблять двоє найкращих виконавців, і знайдіть спільне.'],
+['Перша стежка','Стандарт записаний, але його не читають. Живе в папці, а не в роботі.','Скоротіть його до однієї сторінки й показуйте на кожному онбордингу.'],
+['Перевал','За стандартом працюють і перевіряють результат.','Додайте метрику й власника, який дивиться на неї щотижня.'],
+['Вершина','Команда сама пропонує і вносить покращення.','Дайте кожному право пропонувати зміну й розглядайте пропозиції щомісяця.']];
+const depth=document.getElementById('depth'),advice=document.getElementById('advice');
+depth.innerHTML=LV.map(([n,d],i)=>`<button type="button" class="lv" data-i="${i}" aria-pressed="${i===1}"><span class="lamps" aria-hidden="true">${[0,1,2,3].map(k=>`<i class="${k<=i?'on':''}"></i>`).join('')}</span><h3>${n}</h3><span class="d d2">${d}</span><span class="here">Ми тут</span></button>`).join('');
+function setD(i){depth.querySelectorAll('.lv').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i));advice.innerHTML=`<b>Наступний крок для рівня «${LV[i][0]}»:</b> ${LV[i][2]}`}
+depth.addEventListener('click',e=>{const b=e.target.closest('.lv');if(b)setD(+b.dataset.i)});setD(1);
+
+/* IV cycle as a trail around a lake */
+(function(){const cx=230,cy=230,R=160,L=['S','D','C','A'];let o=`<circle cx="${cx}" cy="${cy}" r="${R+40}" fill="#132A62"/><circle cx="${cx}" cy="${cy}" r="${R-36}" fill="#1D52B8"/><circle cx="${cx}" cy="${cy}" r="${R-60}" fill="#3F86E0"/><path d="M${cx-60},${cy+10} h120 M${cx-40},${cy+30} h80" stroke="#DDEBFA" stroke-width="4" stroke-linecap="round" opacity=".7"/>`;
+o+=`<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="#8EC3F2" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>`;
+for(let k=0;k<4;k++){const a=-Math.PI/2+k*Math.PI/2,x=cx+Math.cos(a)*R,y=cy+Math.sin(a)*R,a2=a+Math.PI/4,ax=cx+Math.cos(a2)*R,ay=cy+Math.sin(a2)*R,t=a2+Math.PI/2;
+o+=`<path d="M${f(ax+Math.cos(t)*12)},${f(ay+Math.sin(t)*12)} L${f(ax+Math.cos(t-2.4)*11)},${f(ay+Math.sin(t-2.4)*11)} L${f(ax+Math.cos(t+2.4)*11)},${f(ay+Math.sin(t+2.4)*11)}Z" fill="#8EC3F2"/>`;
+o+=`<circle cx="${f(x)}" cy="${f(y)}" r="34" fill="${k===0?'#E08A3C':'#DDEBFA'}"/><text x="${f(x)}" y="${f(y+10)}" text-anchor="middle" font-family="Unbounded,system-ui,sans-serif" font-weight="800" font-size="26" fill="#0A1A45">${L[k]}</text>`}
+o+=`<text x="${cx}" y="${cy-20}" text-anchor="middle" font-family="JetBrains Mono,monospace" font-weight="700" font-size="13" letter-spacing="2" fill="#EAF3FD">СТАНДАРТ</text><text x="${cx}" y="${cy+64}" text-anchor="middle" font-family="JetBrains Mono,monospace" font-weight="700" font-size="12" letter-spacing="2" fill="#DDEBFA">ВЕРСІЯ N+1</text>`;
+document.getElementById('cycle').innerHTML=`<svg viewBox="0 0 460 460">${o}</svg>`})();
+
+/* VI checklist: each tick lifts the traveller higher up the ridge */
+const CK=['Стандарт вміщується на одну сторінку.','У нього є власник, якого знає вся команда.','Зрозуміло, яким має бути результат.','Є приклад хорошого результату.','Новачок може виконати роботу за ним без допомоги.','Є метрика, за якою видно, що стандарт працює.','Вказано дату наступного перегляду.','Будь-хто може запропонувати зміну.'];
+const items=document.getElementById('items');items.innerHTML=CK.map((t,i)=>`<label for="c${i}"><input type="checkbox" id="c${i}"${i<3?' checked':''}><span>${t}</span></label>`).join('');
+const mp=document.getElementById('meterPic');
+function drawMeter(n){const pts=[[30,180],[80,165],[130,150],[180,128],[230,112],[280,92],[330,74],[380,58],[440,38]];
+let o=`<linearGradient id="mg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#AFD3F6"/><stop offset=".6" stop-color="#3F86E0"/><stop offset="1" stop-color="#12307A"/></linearGradient><rect width="480" height="210" fill="url(#mg)"/><circle cx="400" cy="60" r="26" fill="#F3F8FE" opacity=".6"/>`;
+o+=`<path d="${ridge(9,{gy:170,n:3,hMin:40,hMax:90,W:480,H:210})}" fill="#86B8EE"/><path d="M0,210 L0,190 ${pts.map(([x,y])=>`L${x},${y+14}`).join(' ')} L480,30 L480,210Z" fill="#12307A"/>`;
+o+=`<path d="M${pts.map(([x,y])=>`${x},${y+8}`).join(' L')}" fill="none" stroke="#DDEBFA" stroke-width="2" stroke-dasharray="3 6"/>`;
+pts.slice(1).forEach(([x,y],k)=>o+=`<circle cx="${x}" cy="${y+8}" r="5" fill="${k<n?'#E08A3C':'#0A1A45'}" stroke="#DDEBFA" stroke-width="1.5"/>`);
+o+=skyline(5,-10,490,214,.6,'#081845');const [tx,ty]=pts[n];o+=traveller(tx,ty+10,.6);
+mp.innerHTML=`<svg viewBox="0 0 480 210">${o}</svg>`}
+function upd(){const n=items.querySelectorAll('input:checked').length;drawMeter(n);
+const [l,t]=n<=3?['Туман','Поки це радше намір, ніж стандарт. Почніть з однієї сторінки й власника.']:n<=5?['Перша стежка','Основа є. Додайте приклад результату і перевірте стандарт на новачкові.']:n<=7?['Перевал','Стандарт працює. Залиште двері відкритими для покращень і призначте дату перегляду.']:['Вершина','Взірцевий стандарт. Покажіть його іншим командам як приклад.'];
+document.getElementById('lvl').textContent=l;document.getElementById('cnt').textContent=`${n} з 8 позначок`;document.getElementById('lt').textContent=t}
+items.addEventListener('change',upd);upd();
+
+/* closing figure */
+document.getElementById('endFig').innerHTML=panel({W:400,H:470,shapes:`<ellipse cx="220" cy="110" rx="46" ry="54"/><path d="M110,220 Q220,180 320,222 L344,330 L330,440 L80,440 L66,330 Z"/>`,s:.5,opt:{seed:30,top:160,gy:250,tx:.72,vx:.46},after:skyline(8,90,330,465,.6,'#081845')});
+</script>
